@@ -1,0 +1,3 @@
+system,configuration,temperature_K,DNN_A,DFT_A,DFT_source
+W,BCC EOS fit,0,3.167496264742358,3.1740861234314437,this study
+W15Y,periodically repeated 16-atom cell,0,3.2049,3.2025,Jiang and Liu (2016)
