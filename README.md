@@ -55,7 +55,7 @@ Earlier bulk calculations gave volumes near 15.9 Å³/atom for W and 16.1 Å³/a
 
 ## Scope
 
-The model was developed for W-rich systems. The study examined grain boundary segregation and early neck formation in W-3 at.% Y. Validate predictions independently for other compositions, irradiation cascades or highly disordered states.
+The model was developed for W-rich systems. The study examined grain boundary segregation and activated sintering in W-3 at.% Y. Validate predictions independently for other compositions, irradiation cascades or highly disordered states.
 
 ## File integrity
 
